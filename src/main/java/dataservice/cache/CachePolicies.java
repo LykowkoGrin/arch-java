@@ -5,10 +5,10 @@ public final class CachePolicies {
     }
 
     public static CachePolicy allResults() {
-        throw new UnsupportedOperationException();
+        return (key, result) -> true;
     }
 
     public static CachePolicy presentResultsOnly() {
-        throw new UnsupportedOperationException();
+        return (key, result) -> result.isPresent();
     }
 }

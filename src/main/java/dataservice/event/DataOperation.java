@@ -1,6 +1,5 @@
 package dataservice.event;
 
 public enum DataOperation {
-    SAVED,
-    DELETED
+    SAVED, DELETED
 }
